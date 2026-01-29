@@ -1,0 +1,18 @@
+{
+  "name": "class08_bt_cuoi_khoa",
+  "version": "1.0.0",
+  "description": "Đây là **dự án cuối khóa môn Automation Testing tại Cybersoft**, được xây dựng nhằm mục đích áp dụng các kiến thức đã học để **xây dựng một framework kiểm thử tự động Web UI hoàn chỉnh** bằng **Playwright** và **TypeScript**.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.1.0"
+  }
+}

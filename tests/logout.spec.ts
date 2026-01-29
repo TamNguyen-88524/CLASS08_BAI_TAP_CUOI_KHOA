@@ -1,0 +1,19 @@
+import { expect, test } from '../fixtures/custom-fixtures';
+
+test.describe('Logout Feature Tests', () => {
+
+    test.beforeEach(async ({ homePage, authenticatedPage }) => {
+        console.log('Trang chủ - Click nút Đăng xuất')
+    })
+
+    test('Verify logout successfully', async ({ homePage }) => {
+        console.log('Đăng xuất thành công');
+        await homePage.logout();
+        //await homePage.clickYesDangXuat(); 
+        await expect(homePage.getLblLogoutMsgLocator()).toBeVisible();
+    })
+
+     test.afterEach(async ({ page }) => {
+       console.log(`Test finished at: ${new Date().toLocaleString()}`);
+    })
+})
